@@ -58,9 +58,6 @@ days in Extreme Fear. Notable extremes from the series:
 | Jun 13, 2023 | 92.06 | The highest reading in the series. It printed 90.51 the following day. |
 | Nov 7, 2024 | 90.44 | The highest reading of 2024, in the days right after the U.S. election. |
 
-As of the latest reading (November 25, 2026), the gauge sits at 13.86 —
-an eighth straight trading day in Extreme Fear.
-
 ## The feed
 
 ```
@@ -192,7 +189,8 @@ the feed is displayed (see Terms).
 
 ## Terms
 
-The feed is free to read and display with a visible link back to
+The feed is free to read and display with a visible credit —
+"Fear Gauge by Trifecta Signals" — linking back to
 https://trifectasignals.com/fear-gauge. The data is provided as-is, without
 warranty, and is not financial advice. The Trifecta Signals name and logo
 are not licensed by this repository.
@@ -200,3 +198,8 @@ are not licensed by this repository.
 The example code in this repository is licensed under the MIT License —
 see [LICENSE](LICENSE). The MIT License covers the code only, not the feed
 data.
+
+## More from Trifecta Signals
+
+More free market tools, trackers, and research from Trifecta Signals are
+collected on the [Resources page](https://trifectasignals.com/resources).
