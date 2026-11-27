@@ -6,6 +6,8 @@ conditions once a day, after the close, and expresses them as a single
 number and zone. The gauge page — with the chart, history, and an
 embeddable widget — is at **https://trifectasignals.com/fear-gauge**.
 
+![Trifecta Fear Gauge — current reading card](preview.png)
+
 ## What the gauge is
 
 Think of it as a thermometer for the U.S. stock market's mood. A reading
